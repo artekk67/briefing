@@ -1,0 +1,108 @@
+{
+  "date": "2026-12-19",
+  "generatedAt": "2026-12-19T09:50:26.254Z",
+  "mode": "regeln",
+  "items": [
+    {
+      "rank": 1,
+      "title": "Koalition: Union mahnt designierte SPD-Spitze zu Zusammenarbeit",
+      "summary": "Unionspolitiker haben die designierten SPD-Vorsitzenden zur weiteren gemeinsamen Arbeit aufgerufen. Die CSU warnt vor einer »Opposition in der Regierung«.",
+      "url": "https://www.zeit.de/politik/deutschland/2026-12/spd-manuela-schwesig-hubertus-heil-alexander-hoffmann-boris-rhein-gxe",
+      "source": "DIE ZEIT",
+      "category": "de",
+      "publishedAt": "2026-12-19T08:14:43.000Z",
+      "alsoReportedBy": []
+    },
+    {
+      "rank": 2,
+      "title": "Tschentscher: \"Ein starkes Signal an Dobrindt und die Regierung\"",
+      "summary": "Hamburgs Erster Bürgermeister sieht in dem Bundesrats-Votum zur AfD einen Auftrag an die Bundesregierung. Falls es zu einem Verbotsverfahren kommen sollte, müsse dies gut vorbereitet sein, sagte der SPD-Politiker in den tagesthemen.",
+      "url": "https://www.tagesschau.de/inland/innenpolitik/tschentscher-afd-tagesthemen-100.html",
+      "source": "tagesschau.de",
+      "category": "de",
+      "publishedAt": "2026-12-18T23:02:23.000Z",
+      "alsoReportedBy": []
+    },
+    {
+      "rank": 3,
+      "title": "AfD-Verbotsverfahren: Länderchefs machen im Umgang mit der AfD Druck auf die Bundesregierung",
+      "summary": "Länderchefs haben auf Kritik an der geplanten Arbeitsgruppe zur AfD reagiert. Schleswig-Holsteins Ministerpräsident Günther verwies Unionskollegen auf das Grundgesetz.",
+      "url": "https://www.zeit.de/politik/deutschland/2026-12/arbeitsgruppe-afd-daniel-guenther-alexander-dobrindt-peter-tschentscher-gxe",
+      "source": "DIE ZEIT",
+      "category": "de",
+      "publishedAt": "2026-12-19T08:43:54.000Z",
+      "alsoReportedBy": []
+    },
+    {
+      "rank": 4,
+      "title": "Haushaltssperre für Sachsen-Anhalt: AfD in Sachsen-Anhalt – wann wird sparen politisch?",
+      "summary": "In Sachsen-Anhalt sorgt eine Haushaltssperre für Unsicherheit bei Vereinen und Trägern. Welche Folgen hat das?",
+      "url": "https://www.zeit.de/politik/2026-12/haushaltssperre-sachsen-anhalt-frauenhaeuser-nachrichtenpodcast",
+      "source": "DIE ZEIT",
+      "category": "welt",
+      "publishedAt": "2026-12-19T05:12:46.000Z",
+      "alsoReportedBy": []
+    },
+    {
+      "rank": 5,
+      "title": "Liveblog Nahost: US-Regierung genehmigt Waffenlieferung an Israel",
+      "summary": "Unter anderem Raketen und Bomben für fast sieben Milliarden Dollar +++ Deutschland und andere Länder bereit für Gespräche mit Iran +++ Eisenkot: Werden nicht so schnell aus Gaza abziehen +++ alle Entwicklungen im Liveblog",
+      "url": "https://www.faz.net/aktuell/politik/ausland/liveblog-nahost-us-regierung-genehmigt-waffenlieferung-an-israel-faz-200583539.html",
+      "source": "FAZ",
+      "category": "welt",
+      "publishedAt": "2026-12-19T08:16:32.000Z",
+      "alsoReportedBy": []
+    },
+    {
+      "rank": 6,
+      "title": "KI-Notaus bei Adobe und Fujis Hacker-Bann – die Fotonews der Woche 51/2026",
+      "summary": "Adobe baut einen KI-Schalter ein, Fujifilm warnt vor Hack-Firmware, Timex wirbt mit KI fürs Analoge, Nan Goldin erobert britische Plakatwände.",
+      "url": "https://www.heise.de/news/KI-Notaus-bei-Adobe-und-Fujis-Hacker-Bann-die-Fotonews-der-Woche-51-2026-11566137.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+      "source": "heise online",
+      "category": "tech",
+      "publishedAt": "2026-12-19T09:00:00.000Z",
+      "alsoReportedBy": []
+    },
+    {
+      "rank": 7,
+      "title": "AfD-Verbotsverfahren: Bundesregierung sucht einheitliche Linie im Umgang mit der AfD",
+      "summary": "Alexander Dobrindt hält eine von den Bundesländern geplante Arbeitsgruppe zur AfD für »den falschen Weg«. Die Bundesregierung sucht nun nach einer Lösung mit den Ländern.",
+      "url": "https://www.zeit.de/politik/deutschland/2026-12/afd-verbot-bundesrat-bund-laender-arbeitsgruppe-alexander-dobrindt",
+      "source": "DIE ZEIT",
+      "category": "de",
+      "publishedAt": "2026-12-18T20:01:11.000Z",
+      "alsoReportedBy": []
+    },
+    {
+      "rank": 8,
+      "title": "Dobrindt will Arbeitsgruppe zu AfD-Verbotsverfahren offenbar nicht einberufen",
+      "summary": "Der Bundesrat fordert die Bundesregierung auf, eine Arbeitsgruppe zum rechtlichen Umgang mit der AfD einzurichten. Innenminister Dobrindt hält diese aber für \"wenig sinnvoll\" - und will der Forderung offenbar nicht nachkommen.",
+      "url": "https://www.tagesschau.de/inland/innenpolitik/dobrindt-afd-verbotsverfahren-104.html",
+      "source": "tagesschau.de",
+      "category": "de",
+      "publishedAt": "2026-12-18T19:25:47.000Z",
+      "alsoReportedBy": []
+    },
+    {
+      "rank": 9,
+      "title": "KI ohne Cloud: Agenten, Fotobearbeitung & große LLMs jetzt lokal & ohne Abo",
+      "summary": "Welche Hardware reicht für lokale KI? Wir zeigen den Einstieg und testen große Sprachmodelle, Bild-KI und Agenten.",
+      "url": "https://www.heise.de/bestenlisten/ratgeber/ki-ohne-cloud-agenten-fotobearbeitung-und-grosse-llms-jetzt-lokal-und-ohne-abo/dc486xv?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+      "source": "heise online",
+      "category": "tech",
+      "publishedAt": "2026-12-18T19:00:00.000Z",
+      "alsoReportedBy": []
+    },
+    {
+      "rank": 10,
+      "title": "Handyticket.de-Ausfall: Deutschlandticket-App wieder lauffähig – Rest noch nicht",
+      "summary": "Init Cloud Solutions hat ihre Deutschlandticket-App wieder zum Laufen gebracht. Es fehlen weiter Informationen über die Hintergründe des Ausfalls.",
+      "url": "https://www.heise.de/news/Handyticket-de-Ausfall-Deutschlandticket-App-wieder-lauffaehig-Rest-noch-nicht-11566013.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+      "source": "heise online",
+      "category": "tech",
+      "publishedAt": "2026-12-19T09:26:00.000Z",
+      "alsoReportedBy": []
+    }
+  ],
+  "notes": []
+}
