@@ -1,6 +1,11 @@
 {
   "briefings": [
     {
+      "date": "2026-12-20",
+      "title": "Deutschland Liveblog: AfD-Verbotsprüfung: SPD erwartet Unterstützung von Dobrindt",
+      "count": 10
+    },
+    {
       "date": "2026-12-19",
       "title": "Koalition: Union mahnt designierte SPD-Spitze zu Zusammenarbeit",
       "count": 10
@@ -161,5 +166,5 @@
       "count": 10
     }
   ],
-  "updatedAt": "2026-12-19T09:50:26.254Z"
+  "updatedAt": "2026-12-20T09:53:22.262Z"
 }
